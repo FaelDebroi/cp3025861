@@ -1,0 +1,6 @@
+com\ms\user\repositories\UserRepository.class
+com\ms\user\controllers\UserController.class
+com\ms\user\models\UserModel.class
+com\ms\user\UserApplication.class
+com\ms\user\services\UserService.class
+com\ms\user\dtos\UserRecordDto.class

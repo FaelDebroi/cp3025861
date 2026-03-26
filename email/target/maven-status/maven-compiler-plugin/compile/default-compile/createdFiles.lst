@@ -1,0 +1,4 @@
+com\ms\email\consumers\EmailConsumer.class
+com\ms\email\EmailApplication.class
+com\ms\email\configs\RabbitMQConfig.class
+com\ms\email\dtos\EmailRecordDto.class
